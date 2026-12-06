@@ -22,7 +22,7 @@ Vault: `~/Documents/geumgo`. Notes go in `003-source/`, tags live in `001-tags/`
 
 If I give you only a link, ask me for a transcript, captions, or my viewing notes that I'm allowed to share. Ask for the title and any citation details the material doesn't include. Read pasted text and local text files directly. If I give you viewing notes or an excerpt, say what coverage is missing and don't invent timestamps.
 
-For a local JSON3 caption file, run `node ~/.config/pi/agent/skills/clanker-notes/scripts/fetch.ts '<youtube-video-url>' '<local-captions.json3>'`. If I also provide a local video metadata JSON file, pass its path as the third argument. The script uses the URL only for the citation and returns JSON with a citation and `contentPath`. Read that file in full, in chunks if needed. On `{"error": …}`, report the `message`.
+For a local JSON3 caption file, run `node <skill-dir>/scripts/fetch.ts '<youtube-video-url>' '<local-captions.json3>'`, where `<skill-dir>` is the directory containing this SKILL.md. If I also provide a local video metadata JSON file, pass its path as the third argument. The script uses the URL only for the citation and returns JSON with a citation and `contentPath`. Read that file in full, in chunks if needed. On `{"error": …}`, report the `message`.
 
 Do not retrieve YouTube or other Google service content with `yt-dlp`, browser automation (including lent tabs), HTTP tools, or transcript services. Do not read, export, or pass browser cookies or session tokens. `yt-dlp --skip-download` still contacts YouTube; it is not an offline mode.
 
