@@ -1,6 +1,7 @@
 ---
 name: clanker-notes
 description: Writes comprehensive source notes in my Obsidian vault from transcripts I provide or webpages read through browse. Use when I ask for notes on a YouTube video, article, or lent browser tab, or mention clanker-notes.
+disable-model-invocation: true
 ---
 
 # Clanker notes

@@ -1,6 +1,7 @@
 ---
 name: iyagi-incubator
 description: Creates short Korean stories constrained to the learner's known grammar formulas and language level. Use when the user wants Korean reading or writing practice, asks for a Korean story/composition, or mentions Korean grammar practice.
+disable-model-invocation: true
 ---
 
 # Iyagi Incubator

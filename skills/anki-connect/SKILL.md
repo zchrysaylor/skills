@@ -1,6 +1,7 @@
 ---
 name: anki-connect
 description: Reads and manages Anki decks, notes, cards, models, media, and sync through the AnkiConnect API. Use when the user asks to inspect or modify Anki data, review or reschedule cards, import collections, manage media, sync Anki, or update this skill from upstream AnkiConnect.
+disable-model-invocation: true
 ---
 
 # AnkiConnect
